@@ -1,28 +1,42 @@
-HTML
 <!DOCTYPE html>
 <html lang="de">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Söylemez Unternehmen — Großhandel für Gastronomie & Lebensmittel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                        display: ['"Fraunces"', 'Georgia', 'serif'],
+                    },
+                },
+            },
+        };
+    </script>
 </head>
-<body class="bg-[#EDF7F2] text-stone-900 antialiased">
+<body class="bg-[#EDF7F2] text-[#16261E] antialiased">
     <!-- Üst Menü -->
-   <header class="sticky top-0 z-20 bg-[#EDF7F2]/90 backdrop-blur border-b border-emerald-900/10">
+    <header class="sticky top-0 z-20 bg-[#EDF7F2]/90 backdrop-blur border-b border-[#16261E]/10">
         <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
             <div class="min-w-0">
-                <span class="font-bold text-lg tracking-tight">Söylemez Unternehmen</span>
-                <span data-i18n="brandTag" class="hidden sm:inline-block ml-2 text-xs text-stone-500">Großhandel Gewürze & Lebensmittel</span>
+                <span class="font-display font-bold text-lg tracking-tight text-[#16261E]">Söylemez Unternehmen</span>
+                <span data-i18n="brandTag" class="hidden sm:inline-block ml-2 text-xs text-[#3F554A]">Großhandel Gewürze & Lebensmittel</span>
             </div>
             <div class="flex items-center gap-2 shrink-0">
-                <a href="#secili-urunler" data-i18n="navFeatured" class="hidden md:inline-block text-sm text-stone-600 hover:text-stone-900 px-3 py-2">Highlights</a>
-                <div class="flex items-center bg-stone-100 rounded-xl p-1 text-xs font-bold border border-stone-200" role="group" aria-label="Language switch">
+                <a href="#secili-urunler" data-i18n="navFeatured" class="hidden md:inline-block text-sm font-medium text-[#3F554A] hover:text-[#16261E] px-3 py-2">Highlights</a>
+                <div class="flex items-center bg-white/80 rounded-xl p-1 text-xs font-semibold border border-[#16261E]/15" role="group" aria-label="Language switch">
                     <button id="btn-de" onclick="setLang('de')" class="px-2.5 py-1.5 rounded-lg transition">DE</button>
                     <button id="btn-tr" onclick="setLang('tr')" class="px-2.5 py-1.5 rounded-lg transition">TR</button>
                 </div>
                 <a href="https://soylemez-bestellung.vercel.app/" target="_blank" rel="noopener" data-i18n="navPortal"
-                   class="bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-4 py-2 rounded-xl transition">
+                   class="bg-[#1F6F4A] hover:bg-[#17583A] text-white text-sm font-medium px-4 py-2 rounded-xl transition">
                     Bestellportal
                 </a>
             </div>
@@ -31,23 +45,23 @@ HTML
 
     <!-- Kahraman Alanı -->
     <section class="max-w-5xl mx-auto px-4 py-12 md:py-16">
-        <div class="bg-white border border-stone-200 rounded-3xl p-7 md:p-12 shadow-sm">
-            <p data-i18n="heroEyebrow" class="text-xs font-semibold uppercase tracking-wider text-blue-600 mb-3">
+        <div class="bg-white border border-[#16261E]/10 rounded-3xl p-7 md:p-12 shadow-sm">
+            <p data-i18n="heroEyebrow" class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#1F6F4A] mb-3">
                 Versorgung für Gastronomie, Metzgereien & Betriebe
             </p>
-            <h1 data-i18n="heroTitle" class="text-3xl md:text-5xl font-extrabold tracking-tight text-stone-900 mb-4">
+            <h1 data-i18n="heroTitle" class="font-display text-2xl sm:text-4xl font-semibold leading-[1.18] tracking-[-0.02em] text-[#16261E] mb-4">
                 Verlässliche Qualität für Ihre Küche, schnell bestellt.
             </h1>
-            <p data-i18n="heroDesc" class="text-stone-600 text-base md:text-lg max-w-2xl mb-8">
+            <p data-i18n="heroDesc" class="text-[15px] sm:text-base leading-relaxed text-[#3F554A] max-w-2xl mb-8">
                 Söylemez Unternehmen beliefert Betriebe im Großhandel mit Gewürzen, Mischungen, Nüssen und ausgewähltem Gastronomiebedarf. Den vollständigen Katalog mit Warenkorb finden Sie direkt im Bestellportal.
             </p>
             <div class="flex flex-wrap gap-3">
                 <a href="https://soylemez-bestellung.vercel.app/" target="_blank" rel="noopener" data-i18n="ctaPortal"
-                   class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3.5 rounded-xl transition">
+                   class="bg-[#1F6F4A] hover:bg-[#17583A] text-white text-sm font-medium px-6 py-3 rounded-xl transition">
                     Zum Bestellportal →
                 </a>
                 <a id="wa-link" href="https://wa.me/491779746329" target="_blank" rel="noopener" data-i18n="ctaWhatsApp"
-                   class="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-6 py-3.5 rounded-xl transition">
+                   class="bg-white hover:bg-[#F5FAF7] text-[#16261E] border border-[#16261E]/20 text-sm font-medium px-6 py-3 rounded-xl transition">
                     WhatsApp Kontakt
                 </a>
             </div>
@@ -58,106 +72,121 @@ HTML
     <section id="secili-urunler" class="max-w-5xl mx-auto px-4 pb-16">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-6 gap-2">
             <div>
-                <h2 data-i18n="featuredTitle" class="text-2xl font-bold text-stone-900">Ausgewählte Produkte</h2>
-                <p data-i18n="featuredDesc" class="text-sm text-stone-500">Alle Artikel sowie Preise pro kg/Stk. finden Sie im Bestellportal.</p>
+                <h2 data-i18n="featuredTitle" class="font-display text-2xl font-semibold text-[#16261E]">Ausgewählte Produkte</h2>
+                <p data-i18n="featuredDesc" class="text-sm text-[#3F554A]">Alle Artikel sowie Preise pro kg/Stk. finden Sie im Bestellportal.</p>
             </div>
             <a href="https://soylemez-bestellung.vercel.app/" target="_blank" rel="noopener" data-i18n="featuredAll"
-               class="text-sm font-semibold text-blue-600 hover:underline">
+               class="text-sm font-semibold text-[#1F6F4A] hover:underline">
                 Vollständige Liste öffnen (75+ Artikel) →
             </a>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             <!-- 1. Renkli Biber Karışımı -->
-            <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm">
-                <div class="aspect-[4/3] bg-stone-100">
+            <article class="bg-white border border-[#16261E]/10 rounded-2xl overflow-hidden shadow-sm">
+                <div class="aspect-[4/3] bg-[#E3F1EA]">
                     <img src="https://raw.githubusercontent.com/soylemez-com/soylemez-bestellung/main/pfefferbunt.jpg"
-                         alt="Pfeffer bunt" class="w-full h-full object-cover">
+                         alt="Pfeffer bunt" onerror="this.style.display='none'" class="w-full h-full object-cover">
                 </div>
                 <div class="p-4">
-                    <div class="text-[11px] font-mono text-stone-400">[20551]</div>
-                    <h3 class="font-bold text-base mt-0.5" data-de="Pfeffer bunt" data-tr="Renkli Biber Karışımı">Pfeffer bunt</h3>
-                    <p class="text-sm text-blue-600 font-semibold mt-1">15,00 € / kg</p>
+                    <div class="text-[11px] font-mono text-[#5B7065]">[20551]</div>
+                    <h3 class="font-semibold text-base text-[#16261E] mt-0.5" data-de="Pfeffer bunt" data-tr="Renkli Biber Karışımı">Pfeffer bunt</h3>
+                    <p class="text-sm text-[#1F6F4A] font-semibold mt-1">15,00 € / kg</p>
                 </div>
             </article>
 
             <!-- 2. Pul Biber -->
-            <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm">
-                <div class="aspect-[4/3] bg-stone-100">
+            <article class="bg-white border border-[#16261E]/10 rounded-2xl overflow-hidden shadow-sm">
+                <div class="aspect-[4/3] bg-[#E3F1EA]">
                     <img src="https://raw.githubusercontent.com/soylemez-com/soylemez-bestellung/main/chili-ohnesaat-ext.jpg"
-                         alt="Pul Biber" class="w-full h-full object-cover">
+                         alt="Pul Biber" onerror="this.style.display='none'" class="w-full h-full object-cover">
                 </div>
                 <div class="p-4">
-                    <div class="text-[11px] font-mono text-stone-400">[20111]</div>
-                    <h3 class="font-bold text-base mt-0.5" data-de="Chili gesch. (o. Saat, extra)" data-tr="Pul Biber (Ekstra Acılı)">Chili gesch. (o. Saat, extra)</h3>
-                    <p class="text-sm text-blue-600 font-semibold mt-1">7,50 € / kg</p>
+                    <div class="text-[11px] font-mono text-[#5B7065]">[20111]</div>
+                    <h3 class="font-semibold text-base text-[#16261E] mt-0.5" data-de="Chili gesch. (o. Saat, extra)" data-tr="Pul Biber (Ekstra Acılı)">Chili gesch. (o. Saat, extra)</h3>
+                    <p class="text-sm text-[#1F6F4A] font-semibold mt-1">7,50 € / kg</p>
                 </div>
             </article>
 
             <!-- 3. Beyaz Biber -->
-            <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm">
-                <div class="aspect-[4/3] bg-stone-100">
+            <article class="bg-white border border-[#16261E]/10 rounded-2xl overflow-hidden shadow-sm">
+                <div class="aspect-[4/3] bg-[#E3F1EA]">
                     <img src="https://raw.githubusercontent.com/soylemez-com/soylemez-bestellung/main/pfefferweis.jpg"
-                         alt="Pfeffer weiß" class="w-full h-full object-cover">
+                         alt="Pfeffer weiß" onerror="this.style.display='none'" class="w-full h-full object-cover">
                 </div>
                 <div class="p-4">
-                    <div class="text-[11px] font-mono text-stone-400">[20281]</div>
-                    <h3 class="font-bold text-base mt-0.5" data-de="Pfeffer weiß ganz" data-tr="Tüm Beyaz Biber">Pfeffer weiß ganz</h3>
-                    <p class="text-sm text-blue-600 font-semibold mt-1">15,00 € / kg</p>
+                    <div class="text-[11px] font-mono text-[#5B7065]">[20281]</div>
+                    <h3 class="font-semibold text-base text-[#16261E] mt-0.5" data-de="Pfeffer weiß ganz" data-tr="Tüm Beyaz Biber">Pfeffer weiß ganz</h3>
+                    <p class="text-sm text-[#1F6F4A] font-semibold mt-1">15,00 € / kg</p>
                 </div>
             </article>
 
             <!-- 4. Ceviz -->
-            <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm">
-                <div class="aspect-[4/3] bg-stone-100">
+            <article class="bg-white border border-[#16261E]/10 rounded-2xl overflow-hidden shadow-sm">
+                <div class="aspect-[4/3] bg-[#E3F1EA]">
                     <img src="https://raw.githubusercontent.com/soylemez-com/soylemez-bestellung/main/walnuss.JPG"
-                         alt="Walnuss" class="w-full h-full object-cover">
+                         alt="Walnuss" onerror="this.style.display='none'" class="w-full h-full object-cover">
                 </div>
                 <div class="p-4">
-                    <div class="text-[11px] font-mono text-stone-400">[20701]</div>
-                    <h3 class="font-bold text-base mt-0.5" data-de="Walnuss" data-tr="Ceviz">Walnuss</h3>
-                    <p class="text-sm text-blue-600 font-semibold mt-1">10,50 € / kg</p>
+                    <div class="text-[11px] font-mono text-[#5B7065]">[20701]</div>
+                    <h3 class="font-semibold text-base text-[#16261E] mt-0.5" data-de="Walnuss" data-tr="Ceviz">Walnuss</h3>
+                    <p class="text-sm text-[#1F6F4A] font-semibold mt-1">10,50 € / kg</p>
                 </div>
             </article>
 
             <!-- 5. Sucuk -->
-            <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm">
-                <div class="aspect-[4/3] bg-stone-100">
+            <article class="bg-white border border-[#16261E]/10 rounded-2xl overflow-hidden shadow-sm">
+                <div class="aspect-[4/3] bg-[#E3F1EA]">
                     <img src="https://raw.githubusercontent.com/soylemez-com/soylemez-bestellung/main/sucuk.JPG"
-                         alt="Knoblauchwurst" class="w-full h-full object-cover">
+                         alt="Knoblauchwurst" onerror="this.style.display='none'" class="w-full h-full object-cover">
                 </div>
                 <div class="p-4">
-                    <div class="text-[11px] font-mono text-stone-400">[26003]</div>
-                    <h3 class="font-bold text-base mt-0.5" data-de="Knoblauchwurst (Asil)" data-tr="Kasap Sucuğu (Asil)">Knoblauchwurst (Asil)</h3>
-                    <p class="text-sm text-blue-600 font-semibold mt-1">20,00 € / kg</p>
+                    <div class="text-[11px] font-mono text-[#5B7065]">[26003]</div>
+                    <h3 class="font-semibold text-base text-[#16261E] mt-0.5" data-de="Knoblauchwurst (Asil)" data-tr="Kasap Sucuğu (Asil)">Knoblauchwurst (Asil)</h3>
+                    <p class="text-sm text-[#1F6F4A] font-semibold mt-1">20,00 € / kg</p>
                 </div>
             </article>
 
             <!-- 6. Alüminyum Folyo -->
-            <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm">
-                <div class="aspect-[4/3] bg-stone-100">
+            <article class="bg-white border border-[#16261E]/10 rounded-2xl overflow-hidden shadow-sm">
+                <div class="aspect-[4/3] bg-[#E3F1EA]">
                     <img src="https://raw.githubusercontent.com/soylemez-com/soylemez-bestellung/main/Alifolia.JPG"
-                         alt="Alufolie" class="w-full h-full object-cover">
+                         alt="Alufolie" onerror="this.style.display='none'" class="w-full h-full object-cover">
                 </div>
                 <div class="p-4">
-                    <div class="text-[11px] font-mono text-stone-400">[26004]</div>
-                    <h3 class="font-bold text-base mt-0.5" data-de="Alufolie 800 g, 4 Stück" data-tr="Alüminyum Folyo 800 gr, 4 Adet">Alufolie 800 g, 4 Stück</h3>
-                    <p class="text-sm text-blue-600 font-semibold mt-1">16,50 € / kg</p>
+                    <div class="text-[11px] font-mono text-[#5B7065]">[26004]</div>
+                    <h3 class="font-semibold text-base text-[#16261E] mt-0.5" data-de="Alufolie 800 g, 4 Stück" data-tr="Alüminyum Folyo 800 gr, 4 Adet">Alufolie 800 g, 4 Stück</h3>
+                    <p class="text-sm text-[#1F6F4A] font-semibold mt-1">16,50 € / kg</p>
                 </div>
             </article>
         </div>
     </section>
 
     <!-- Alt Kısım -->
-    <footer class="border-t border-emerald-900/10 bg-[#E3F1EA]">
-        <div class="max-w-5xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-stone-500">
+    <footer class="border-t border-[#16261E]/10 bg-[#E3F1EA]">
+        <div class="max-w-5xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-[#3F554A]">
             <div>
                 <span data-i18n="footerPortal">Söylemez Unternehmen • Bestellung:</span>
-                <a href="https://soylemez-bestellung.vercel.app/" class="text-blue-600 underline ml-1">soylemez-bestellung.vercel.app</a>
+                <a href="https://soylemez-bestellung.vercel.app/" target="_blank" rel="noopener" class="text-[#1F6F4A] font-medium underline ml-1">soylemez-bestellung.vercel.app</a>
             </div>
-            <div>Tel / WhatsApp: +49 177 9746329</div>
+            <div class="flex flex-wrap items-center gap-4">
+                <span>+49 177 9746329</span>
+                <button onclick="openLegal('imprint')" data-i18n="legalImprint" class="underline hover:text-[#16261E]">Impressum</button>
+                <button onclick="openLegal('privacy')" data-i18n="legalPrivacy" class="underline hover:text-[#16261E]">Datenschutz</button>
+            </div>
         </div>
     </footer>
+
+    <!-- Hukuki Metin Modalı -->
+    <div id="legal-modal" class="fixed inset-0 z-50 hidden bg-black/50 p-4 flex items-center justify-center" onclick="if(event.target===this) closeLegal()">
+        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] overflow-y-auto p-6 shadow-xl">
+            <div class="flex items-center justify-between border-b border-[#16261E]/10 pb-3 mb-4">
+                <h2 id="legal-title" class="font-display text-lg font-semibold text-[#16261E]"></h2>
+                <button onclick="closeLegal()" class="text-[#3F554A] hover:text-[#16261E] text-xl leading-none px-2">×</button>
+            </div>
+            <div id="legal-body" class="space-y-3 text-sm text-[#3F554A] leading-relaxed"></div>
+        </div>
+    </div>
 
     <script>
         const translations = {
@@ -175,6 +204,8 @@ HTML
                 featuredDesc: "Alle Artikel sowie Preise pro kg/Stk. finden Sie im Bestellportal.",
                 featuredAll: "Vollständige Liste öffnen (75+ Artikel) →",
                 footerPortal: "Söylemez Unternehmen • Bestellung:",
+                legalImprint: "Impressum",
+                legalPrivacy: "Datenschutz",
                 waText: "Hallo, ich möchte Informationen zum Großhandelssortiment von Söylemez Unternehmen erhalten."
             },
             tr: {
@@ -191,12 +222,72 @@ HTML
                 featuredDesc: "Tüm kalemler ve adet/kg bazlı fiyatlar sipariş portalında listelenir.",
                 featuredAll: "Tüm listeyi aç (75+ ürün) →",
                 footerPortal: "Söylemez Unternehmen • Toptan Sipariş:",
+                legalImprint: "Künye (Impressum)",
+                legalPrivacy: "Gizlilik (Datenschutz)",
                 waText: "Merhaba, Söylemez Unternehmen toptan tedarik hakkında bilgi almak istiyorum."
             }
         };
 
+        const legalDocs = {
+            de: {
+                imprintTitle: "Impressum",
+                imprintHtml: `
+                    <p><strong>Angaben gemäß § 5 DDG:</strong><br>
+                    Söylemez Unternehmen [Rechtsform ergänzen]<br>
+                    [Straße und Hausnummer ergänzen]<br>
+                    [PLZ und Ort ergänzen, Deutschland]</p>
+                    <p><strong>Kontakt:</strong><br>
+                    Telefon / WhatsApp: +49 177 9746329<br>
+                    E-Mail: [E-Mail-Adresse ergänzen]</p>
+                    <p><strong>USt-IdNr.:</strong> [DE-Nummer ergänzen, falls vorhanden]</p>
+                    <p><strong>Hinweis:</strong> Vor der Veröffentlichung bitte alle Platzhalter in eckigen Klammern durch die tatsächlichen Unternehmensdaten ersetzen.</p>
+                `,
+                privacyTitle: "Datenschutzerklärung (DSGVO)",
+                privacyHtml: `
+                    <p><strong>1. Verantwortlicher:</strong> Söylemez Unternehmen (Kontaktdaten siehe Impressum).</p>
+                    <p><strong>2. Hosting:</strong> Diese statische Seite wird über GitHub Pages / CDN ausgeliefert. Beim Aufruf werden technisch erforderliche Verbindungsdaten (z. B. IP-Adresse, Zeitpunkt, Browser) verarbeitet (Art. 6 Abs. 1 lit. f DSGVO).</p>
+                    <p><strong>3. Externe Inhalte & Links:</strong> Produktbilder werden von GitHub (raw.githubusercontent.com) geladen. Der Bestellvorgang erfolgt auf <em>soylemez-bestellung.vercel.app</em>; bei Klick auf WhatsApp erfolgt die Kommunikation direkt über WhatsApp Ireland Ltd.</p>
+                    <p><strong>4. Lokaler Speicher:</strong> Ihre Sprachauswahl (DE/TR) wird nur lokal im Browser (<em>localStorage</em>) gespeichert.</p>
+                    <p><strong>5. Ihre Rechte:</strong> Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch sowie Beschwerderecht bei der zuständigen Aufsichtsbehörde.</p>
+                `
+            },
+            tr: {
+                imprintTitle: "Künye / Impressum",
+                imprintHtml: `
+                    <p><strong>Almanya § 5 DDG kapsamındaki bilgiler:</strong><br>
+                    Söylemez Unternehmen [Şirket türü eklenecek]<br>
+                    [Cadde ve kapı no eklenecek]<br>
+                    [Posta kodu ve şehir, Almanya]</p>
+                    <p><strong>İletişim:</strong> Tel/WhatsApp: +49 177 9746329 • E-posta: [E-posta eklenecek]</p>
+                    <p><strong>Vergi / USt-IdNr.:</strong> [Varsa eklenecek]</p>
+                    <p><strong>Not:</strong> Yayına almadan önce köşeli parantezli alanları gerçek bilgilerle doldurun.</p>
+                `,
+                privacyTitle: "Gizlilik Politikası (DSGVO / KVKK)",
+                privacyHtml: `
+                    <p><strong>1. Veri Sorumlusu:</strong> Söylemez Unternehmen (iletişim bilgileri künyededir).</p>
+                    <p><strong>2. Barındırma:</strong> Statik sayfa GitHub Pages üzerinden sunulur; erişim sırasında IP adresi ve zaman damgası gibi teknik kayıtlar işlenir.</p>
+                    <p><strong>3. Dış Kaynaklar ve Yönlendirmeler:</strong> Ürün görselleri GitHub üzerinden çağrılır. Sipariş ekranı <em>soylemez-bestellung.vercel.app</em> adresindedir; WhatsApp bağlantısı doğrudan WhatsApp altyapısına yönlendirir.</p>
+                    <p><strong>4. Yerel Kayıt:</strong> Dil tercihiniz (DE/TR) yalnızca tarayıcınızdaki <em>localStorage</em> alanında tutulur.</p>
+                    <p><strong>5. Haklarınız:</strong> Bilgi talep etme, düzeltme, silme, itiraz ve yetkili denetim makamına şikâyet haklarına sahipsiniz.</p>
+                `
+            }
+        };
+
+        let currentLang = 'de';
+
+        function openLegal(type) {
+            const doc = legalDocs[currentLang] || legalDocs.de;
+            document.getElementById('legal-title').textContent = type === 'imprint' ? doc.imprintTitle : doc.privacyTitle;
+            document.getElementById('legal-body').innerHTML = type === 'imprint' ? doc.imprintHtml : doc.privacyHtml;
+            document.getElementById('legal-modal').classList.remove('hidden');
+        }
+
+        function closeLegal() {
+            document.getElementById('legal-modal').classList.add('hidden');
+        }
+
         function setLang(lang) {
-            const currentLang = (lang === 'tr') ? 'tr' : 'de';
+            currentLang = (lang === 'tr') ? 'tr' : 'de';
             const t = translations[currentLang];
             document.documentElement.lang = currentLang;
             document.title = t.pageTitle;
@@ -212,8 +303,8 @@ HTML
 
             document.getElementById('wa-link').href = `https://wa.me/491779746329?text=${encodeURIComponent(t.waText)}`;
 
-            const activeCls = ['bg-white', 'text-stone-900', 'shadow-sm'];
-            const inactiveCls = ['text-stone-500'];
+            const activeCls = ['bg-[#16261E]', 'text-white'];
+            const inactiveCls = ['text-[#3F554A]'];
             const btnDe = document.getElementById('btn-de');
             const btnTr = document.getElementById('btn-tr');
             if (currentLang === 'de') {
