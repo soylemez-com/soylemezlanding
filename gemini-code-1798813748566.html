@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Söylemez Unternehmen — Großhandel für Gastronomie & Lebensmittel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-900 antialiased">
+    <!-- Üst Menü -->
+    <header class="sticky top-0 z-20 bg-white/95 backdrop-blur border-b border-stone-200">
+        <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+            <div class="min-w-0">
+                <span class="font-bold text-lg tracking-tight">Söylemez Unternehmen</span>
+                <span data-i18n="brandTag" class="hidden sm:inline-block ml-2 text-xs text-stone-500">Großhandel Gewürze & Lebensmittel</span>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+                <a href="#secili-urunler" data-i18n="navFeatured" class="hidden md:inline-block text-sm text-stone-600 hover:text-stone-900 px-3 py-2">Highlights</a>
+                <!-- Dil Seçici -->
+                <div class="flex items-center bg-stone-100 rounded-xl p-1 text-xs font-bold border border-stone-200" role="group" aria-label="Language switch">
+                    <button id="btn-de" onclick="setLang('de')" class="px-2.5 py-1.5 rounded-lg transition">DE</button>
+                    <button id="btn-tr" onclick="setLang('tr')" class="px-2.5 py-1.5 rounded-lg transition">TR</button>
+                </div>
+                <a href="https://soylemez-bestellung.vercel.app/" target="_blank" rel="noopener" data-i18n="navPortal"
+                   class="bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-4 py-2 rounded-xl transition">
+                    Bestellportal
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Kahraman Alanı -->
+    <section class="max-w-5xl mx-auto px-4 py-14 md:py-20">
+        <div class="bg-white border border-stone-200 rounded-3xl p-7 md:p-12 shadow-sm">
+            <p data-i18n="heroEyebrow" class="text-xs font-semibold uppercase tracking-wider text-blue-600 mb-3">
+                Versorgung für Gastronomie, Metzgereien & Betriebe
+            </p>
+            <h1 data-i18n="heroTitle" class="text-3xl md:text-5xl font-extrabold tracking-tight text-stone-900 mb-4">
+                Verlässliche Qualität für Ihre Küche, schnell bestellt.
+            </h1>
+            <p data-i18n="heroDesc" class="text-stone-600 text-base md:text-lg max-w-2xl mb-8">
+                Söylemez Unternehmen beliefert Betriebe im Großhandel mit Gewürzen, Mischungen, Nüssen und ausgewähltem Gastronomiebedarf. Den vollständigen Katalog mit Warenkorb finden Sie direkt im Bestellportal.
+            </p>
+            <div class="flex flex-wrap gap-3">
+                <a href="https://soylemez-bestellung.vercel.app/" target="_blank" rel="noopener" data-i18n="ctaPortal"
+                   class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3.5 rounded-xl transition">
+                    Zum Bestellportal →
+                </a>
+                <a id="wa-link" href="https://wa.me/491779746329" target="_blank" rel="noopener" data-i18n="ctaWhatsApp"
+                   class="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-6 py-3.5 rounded-xl transition">
+                    WhatsApp Kontakt
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Öne Çıkan Seçki -->
+    <section id="secili-urunler" class="max-w-5xl mx-auto px-4 pb-14">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-6 gap-2">
+            <div>
+                <h2 data-i18n="featuredTitle" class="text-2xl font-bold text-stone-900">Ausgewählte Produkte</h2>
+                <p data-i18n="featuredDesc" class="text-sm text-stone-500">Alle Artikel sowie Preise pro kg/Stk. finden Sie im Bestellportal.</p>
+            </div>
+            <a href="https://soylemez-bestellung.vercel.app/" target="_blank" rel="noopener" data-i18n="featuredAll"
+               class="text-sm font-semibold text-blue-600 hover:underline">
+                Vollständige Liste öffnen (75+ Artikel) →
+            </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <article class="bg-white border border-stone-200 rounded-2xl p-4 flex gap-4 items-center">
+                <img src="https://raw.githubusercontent.com/soylemez-com/soylemez-bestellung/main/sucuk.JPG"
+                     alt="Knoblauchwurst" onerror="this.style.display='none'"
+                     class="w-16 h-16 rounded-xl object-cover bg-stone-100 shrink-0">
+                <div>
+                    <div class="text-[11px] font-mono text-stone-400">[26003]</div>
+                    <h3 class="font-bold text-sm" data-de="Knoblauchwurst (Asil)" data-tr="Kasap Sucuğu (Asil)">Knoblauchwurst (Asil)</h3>
+                    <p class="text-xs text-blue-600 font-semibold mt-1">20,0
