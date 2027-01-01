@@ -1,3 +1,4 @@
+HTML
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -16,7 +17,6 @@
             </div>
             <div class="flex items-center gap-2 shrink-0">
                 <a href="#secili-urunler" data-i18n="navFeatured" class="hidden md:inline-block text-sm text-stone-600 hover:text-stone-900 px-3 py-2">Highlights</a>
-                <!-- Dil Seçici -->
                 <div class="flex items-center bg-stone-100 rounded-xl p-1 text-xs font-bold border border-stone-200" role="group" aria-label="Language switch">
                     <button id="btn-de" onclick="setLang('de')" class="px-2.5 py-1.5 rounded-lg transition">DE</button>
                     <button id="btn-tr" onclick="setLang('tr')" class="px-2.5 py-1.5 rounded-lg transition">TR</button>
@@ -30,7 +30,7 @@
     </header>
 
     <!-- Kahraman Alanı -->
-    <section class="max-w-5xl mx-auto px-4 py-14 md:py-20">
+    <section class="max-w-5xl mx-auto px-4 py-12 md:py-16">
         <div class="bg-white border border-stone-200 rounded-3xl p-7 md:p-12 shadow-sm">
             <p data-i18n="heroEyebrow" class="text-xs font-semibold uppercase tracking-wider text-blue-600 mb-3">
                 Versorgung für Gastronomie, Metzgereien & Betriebe
@@ -54,8 +54,8 @@
         </div>
     </section>
 
-    <!-- Öne Çıkan Seçki -->
-    <section id="secili-urunler" class="max-w-5xl mx-auto px-4 pb-14">
+    <!-- 6 Öne Çıkan Ürün -->
+    <section id="secili-urunler" class="max-w-5xl mx-auto px-4 pb-16">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-6 gap-2">
             <div>
                 <h2 data-i18n="featuredTitle" class="text-2xl font-bold text-stone-900">Ausgewählte Produkte</h2>
@@ -67,12 +67,170 @@
             </a>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            <article class="bg-white border border-stone-200 rounded-2xl p-4 flex gap-4 items-center">
-                <img src="https://raw.githubusercontent.com/soylemez-com/soylemez-bestellung/main/sucuk.JPG"
-                     alt="Knoblauchwurst" onerror="this.style.display='none'"
-                     class="w-16 h-16 rounded-xl object-cover bg-stone-100 shrink-0">
-                <div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <!-- 1. Renkli Biber Karışımı -->
+            <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm">
+                <div class="aspect-[4/3] bg-stone-100">
+                    <img src="https://raw.githubusercontent.com/soylemez-com/soylemez-bestellung/main/pfefferbunt.jpg"
+                         alt="Pfeffer bunt" class="w-full h-full object-cover">
+                </div>
+                <div class="p-4">
+                    <div class="text-[11px] font-mono text-stone-400">[20551]</div>
+                    <h3 class="font-bold text-base mt-0.5" data-de="Pfeffer bunt" data-tr="Renkli Biber Karışımı">Pfeffer bunt</h3>
+                    <p class="text-sm text-blue-600 font-semibold mt-1">15,00 € / kg</p>
+                </div>
+            </article>
+
+            <!-- 2. Pul Biber -->
+            <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm">
+                <div class="aspect-[4/3] bg-stone-100">
+                    <img src="https://raw.githubusercontent.com/soylemez-com/soylemez-bestellung/main/chili-ohnesaat-ext.jpg"
+                         alt="Pul Biber" class="w-full h-full object-cover">
+                </div>
+                <div class="p-4">
+                    <div class="text-[11px] font-mono text-stone-400">[20111]</div>
+                    <h3 class="font-bold text-base mt-0.5" data-de="Chili gesch. (o. Saat, extra)" data-tr="Pul Biber (Ekstra Acılı)">Chili gesch. (o. Saat, extra)</h3>
+                    <p class="text-sm text-blue-600 font-semibold mt-1">7,50 € / kg</p>
+                </div>
+            </article>
+
+            <!-- 3. Beyaz Biber -->
+            <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm">
+                <div class="aspect-[4/3] bg-stone-100">
+                    <img src="https://raw.githubusercontent.com/soylemez-com/soylemez-bestellung/main/pfefferweis.jpg"
+                         alt="Pfeffer weiß" class="w-full h-full object-cover">
+                </div>
+                <div class="p-4">
+                    <div class="text-[11px] font-mono text-stone-400">[20281]</div>
+                    <h3 class="font-bold text-base mt-0.5" data-de="Pfeffer weiß ganz" data-tr="Tüm Beyaz Biber">Pfeffer weiß ganz</h3>
+                    <p class="text-sm text-blue-600 font-semibold mt-1">15,00 € / kg</p>
+                </div>
+            </article>
+
+            <!-- 4. Ceviz -->
+            <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm">
+                <div class="aspect-[4/3] bg-stone-100">
+                    <img src="https://raw.githubusercontent.com/soylemez-com/soylemez-bestellung/main/walnuss.JPG"
+                         alt="Walnuss" class="w-full h-full object-cover">
+                </div>
+                <div class="p-4">
+                    <div class="text-[11px] font-mono text-stone-400">[20701]</div>
+                    <h3 class="font-bold text-base mt-0.5" data-de="Walnuss" data-tr="Ceviz">Walnuss</h3>
+                    <p class="text-sm text-blue-600 font-semibold mt-1">10,50 € / kg</p>
+                </div>
+            </article>
+
+            <!-- 5. Sucuk -->
+            <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm">
+                <div class="aspect-[4/3] bg-stone-100">
+                    <img src="https://raw.githubusercontent.com/soylemez-com/soylemez-bestellung/main/sucuk.JPG"
+                         alt="Knoblauchwurst" class="w-full h-full object-cover">
+                </div>
+                <div class="p-4">
                     <div class="text-[11px] font-mono text-stone-400">[26003]</div>
-                    <h3 class="font-bold text-sm" data-de="Knoblauchwurst (Asil)" data-tr="Kasap Sucuğu (Asil)">Knoblauchwurst (Asil)</h3>
-                    <p class="text-xs text-blue-600 font-semibold mt-1">20,0
+                    <h3 class="font-bold text-base mt-0.5" data-de="Knoblauchwurst (Asil)" data-tr="Kasap Sucuğu (Asil)">Knoblauchwurst (Asil)</h3>
+                    <p class="text-sm text-blue-600 font-semibold mt-1">20,00 € / kg</p>
+                </div>
+            </article>
+
+            <!-- 6. Alüminyum Folyo -->
+            <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm">
+                <div class="aspect-[4/3] bg-stone-100">
+                    <img src="https://raw.githubusercontent.com/soylemez-com/soylemez-bestellung/main/Alifolia.JPG"
+                         alt="Alufolie" class="w-full h-full object-cover">
+                </div>
+                <div class="p-4">
+                    <div class="text-[11px] font-mono text-stone-400">[26004]</div>
+                    <h3 class="font-bold text-base mt-0.5" data-de="Alufolie 800 g, 4 Stück" data-tr="Alüminyum Folyo 800 gr, 4 Adet">Alufolie 800 g, 4 Stück</h3>
+                    <p class="text-sm text-blue-600 font-semibold mt-1">16,50 € / kg</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Alt Kısım -->
+    <footer class="border-t border-stone-200 bg-white">
+        <div class="max-w-5xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-stone-500">
+            <div>
+                <span data-i18n="footerPortal">Söylemez Unternehmen • Bestellung:</span>
+                <a href="https://soylemez-bestellung.vercel.app/" class="text-blue-600 underline ml-1">soylemez-bestellung.vercel.app</a>
+            </div>
+            <div>Tel / WhatsApp: +49 177 9746329</div>
+        </div>
+    </footer>
+
+    <script>
+        const translations = {
+            de: {
+                pageTitle: "Söylemez Unternehmen — Großhandel für Gastronomie & Lebensmittel",
+                brandTag: "Großhandel Gewürze & Lebensmittel",
+                navFeatured: "Highlights",
+                navPortal: "Bestellportal",
+                heroEyebrow: "Versorgung für Gastronomie, Metzgereien & Betriebe",
+                heroTitle: "Verlässliche Qualität für Ihre Küche, schnell bestellt.",
+                heroDesc: "Söylemez Unternehmen beliefert Betriebe im Großhandel mit Gewürzen, Mischungen, Nüssen und ausgewähltem Gastronomiebedarf. Den vollständigen Katalog mit Warenkorb finden Sie direkt im Bestellportal.",
+                ctaPortal: "Zum Bestellportal →",
+                ctaWhatsApp: "WhatsApp Kontakt",
+                featuredTitle: "Ausgewählte Produkte",
+                featuredDesc: "Alle Artikel sowie Preise pro kg/Stk. finden Sie im Bestellportal.",
+                featuredAll: "Vollständige Liste öffnen (75+ Artikel) →",
+                footerPortal: "Söylemez Unternehmen • Bestellung:",
+                waText: "Hallo, ich möchte Informationen zum Großhandelssortiment von Söylemez Unternehmen erhalten."
+            },
+            tr: {
+                pageTitle: "Söylemez Unternehmen — Restoran & Toptan Gıda Tedarik",
+                brandTag: "Toptan Baharat & Gıda",
+                navFeatured: "Öne Çıkanlar",
+                navPortal: "Sipariş Portalı",
+                heroEyebrow: "Restoran, Kasap & İşletmeler İçin Tedarik",
+                heroTitle: "Mutfak ve üretim için standart kalite, hızlı sipariş.",
+                heroDesc: "Söylemez Unternehmen; baharat çeşitleri, karışımlar, kuruyemiş ve seçili sarf ürünlerinde işletmelere toptan tedarik sağlar. Tam katalog ve anlık sepet hesabı sipariş ekranındadır.",
+                ctaPortal: "Sipariş Portalına Git →",
+                ctaWhatsApp: "WhatsApp İletişim",
+                featuredTitle: "Öne Çıkan Ürünlerden Seçki",
+                featuredDesc: "Tüm kalemler ve adet/kg bazlı fiyatlar sipariş portalında listelenir.",
+                featuredAll: "Tüm listeyi aç (75+ ürün) →",
+                footerPortal: "Söylemez Unternehmen • Toptan Sipariş:",
+                waText: "Merhaba, Söylemez Unternehmen toptan tedarik hakkında bilgi almak istiyorum."
+            }
+        };
+
+        function setLang(lang) {
+            const currentLang = (lang === 'tr') ? 'tr' : 'de';
+            const t = translations[currentLang];
+            document.documentElement.lang = currentLang;
+            document.title = t.pageTitle;
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (t[key]) el.textContent = t[key];
+            });
+
+            document.querySelectorAll('[data-de][data-tr]').forEach(el => {
+                el.textContent = el.getAttribute(currentLang === 'tr' ? 'data-tr' : 'data-de');
+            });
+
+            document.getElementById('wa-link').href = `https://wa.me/491779746329?text=${encodeURIComponent(t.waText)}`;
+
+            const activeCls = ['bg-white', 'text-stone-900', 'shadow-sm'];
+            const inactiveCls = ['text-stone-500'];
+            const btnDe = document.getElementById('btn-de');
+            const btnTr = document.getElementById('btn-tr');
+            if (currentLang === 'de') {
+                btnDe.classList.add(...activeCls); btnDe.classList.remove(...inactiveCls);
+                btnTr.classList.remove(...activeCls); btnTr.classList.add(...inactiveCls);
+            } else {
+                btnTr.classList.add(...activeCls); btnTr.classList.remove(...inactiveCls);
+                btnDe.classList.remove(...activeCls); btnDe.classList.add(...inactiveCls);
+            }
+
+            try { localStorage.setItem('soylemez_lang', currentLang); } catch (e) {}
+        }
+
+        const savedLang = (() => {
+            try { return localStorage.getItem('soylemez_lang'); } catch (e) { return null; }
+        })();
+        setLang(savedLang === 'tr' ? 'tr' : 'de');
+    </script>
+</body>
+</html>
